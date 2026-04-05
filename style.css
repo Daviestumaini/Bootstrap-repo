@@ -1,0 +1,35 @@
+/* style.css */
+body { 
+    font-family: 'Poppins', sans-serif; 
+}
+
+h1, h2, .navbar-brand { 
+    font-family: 'Playfair Display', serif; 
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1600');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.menu-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.btn-primary {
+    background-color: #d4a373;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #bc8a5f;
+}
